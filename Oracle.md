@@ -6,7 +6,16 @@ La siguiente imagen, describe la página de descarga del proveedor.
 
 ![image](https://user-images.githubusercontent.com/109394677/205098921-c9119c85-ba25-449c-a69c-9fd186a479a2.png)
 
-Una vez que se ha descargado la librería necesaria, es necesario agregar a la variable de entorno (PATH), del sistema operativo. Al final de la página de descarga, están las instrucciones de instalación. 
+Una vez que se ha descargado la librería necesaria, descomprime el contenido en alguna carpeta de tu computador, que no contenga caracteres especiales, ni espacios. Por ejemplo: 
+
+![image](https://user-images.githubusercontent.com/109394677/205130132-41aa0cf8-5f39-4b69-87fc-a0512205da59.png)
+
+En mi caso, tengo una partición adicional, unidad llamada `Z:\`. En tu caso, puedes descomprimir en `C:\`, y considera esta ruta para el resto del documento. 
+
+![image](https://user-images.githubusercontent.com/109394677/205130447-fbecb2c2-bc6b-4933-9711-9e9194ee2ce0.png)
+
+
+es necesario agregar a la variable de entorno (PATH), del sistema operativo. Al final de la página de descarga, están las instrucciones de instalación. 
 
 Para un entorno Microsoft Windows, se debe agregar la carpeta a las variables de entorno PATH, dando click con el derecho, y luego propiedades. 
 ![image](https://user-images.githubusercontent.com/109394677/205100907-d5f6aba1-b465-4e07-8d19-1be26b71b212.png)
