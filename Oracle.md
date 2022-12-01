@@ -2,7 +2,22 @@
 Para trabajar con una base de datos oracle, se debe tener instaladas las librerías, las cuales pueden ser obtenidas desde: 
 [Oracle Instant Client](https://www.oracle.com/database/technologies/instant-client.html), en donde se debe realizar la descarga para el sistema operativo / arquitectura en la cual se está trabajando, ya sea X86/64. 
 
+La siguiente imagen, describe la página de descarga del proveedor.
+
 ![image](https://user-images.githubusercontent.com/109394677/205098921-c9119c85-ba25-449c-a69c-9fd186a479a2.png)
+
+Una vez que se ha descargado la librería necesaria, es necesario agregar a la variable de entorno (PATH), del sistema operativo. Al final de la página de descarga, están las instrucciones de instalación. 
+
+Para un entorno Microsoft Windows, se debe agregar la carpeta a las variables de entorno PATH, dando click con el derecho, y luego propiedades. 
+![image](https://user-images.githubusercontent.com/109394677/205100907-d5f6aba1-b465-4e07-8d19-1be26b71b212.png)
+
+![image](https://user-images.githubusercontent.com/109394677/205101575-fcd37225-3467-4d49-bff0-ad6a3b2115e8.png)
+
+![image](https://user-images.githubusercontent.com/109394677/205101730-2dd45c58-ab1a-432d-8a96-ddd26e9dc116.png)
+
+![image](https://user-images.githubusercontent.com/109394677/205101987-63c8b46f-c76b-4582-9055-93c67e2a6024.png)
+
+
 
 
 
