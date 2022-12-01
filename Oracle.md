@@ -29,9 +29,11 @@ Para un entorno Microsoft Windows, se debe agregar la carpeta a las variables de
 ![image](https://user-images.githubusercontent.com/109394677/205100907-d5f6aba1-b465-4e07-8d19-1be26b71b212.png)
 
 * A continuación
+
 ![image](https://user-images.githubusercontent.com/109394677/205101575-fcd37225-3467-4d49-bff0-ad6a3b2115e8.png)
 
 * Posteriormente, 
+
 ![image](https://user-images.githubusercontent.com/109394677/205101730-2dd45c58-ab1a-432d-8a96-ddd26e9dc116.png)
 
 * Luego realizar
@@ -47,6 +49,8 @@ Para un entorno Microsoft Windows, se debe agregar la carpeta a las variables de
 Cambia el Terminal que trae por defecto VSCode (powershell), por CMD, presionando las teclas CTRL+SHIFT+P, y escribe `>Terminal: Select Default Profile`, como indica la siguiente figura. 
 
 ![image](https://user-images.githubusercontent.com/109394677/205104243-ad9612b7-c442-4077-8109-759cb4cbc76b.png)
+
+* Luego, 
 
 ![image](https://user-images.githubusercontent.com/109394677/205104501-ea15f255-9e7d-4c48-8cd0-c0dbd571d609.png)
 
