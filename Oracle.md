@@ -17,7 +17,7 @@ Para trabajar con una base de datos oracle, se debe tener instaladas las librer�
 
 ![image](https://user-images.githubusercontent.com/109394677/205130132-41aa0cf8-5f39-4b69-87fc-a0512205da59.png)
 
-* En mi caso, tengo una partición adicional, unidad llamada `Z:\`. En tu caso, puedes descomprimir en `C:\`, y considera esta ruta para el resto del documento. 
+* En mi caso, tengo una partición adicional, unidad llamada `Z:\`. En tu caso, puedes descomprimir en `C:\`, y considera esta ruta para el resto del documento. Procura descomprimir el contenido en una ruta de rápido acceso, que no contenga caracteres especiales como tildes, y espacios, ya que podría generar algún problema al reconocer las rutas. 
 
 ![image](https://user-images.githubusercontent.com/109394677/205130447-fbecb2c2-bc6b-4933-9711-9e9194ee2ce0.png)
 
