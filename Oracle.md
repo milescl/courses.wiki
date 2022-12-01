@@ -1,1 +1,6 @@
 # Recursos Oracle
+
+## Python
+
+
+## Javascript
