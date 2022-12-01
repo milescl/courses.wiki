@@ -108,7 +108,8 @@ for row in c:
 
 
 ```
-
+**NOTA IMPORTANTE:** En las rutas, reemplaza los backslashes `\`  por slashes `/`
+ 
 ![image](https://user-images.githubusercontent.com/109394677/205113555-752138fe-6bd1-4376-b3a4-6670d22bf905.png)
 
 ## Javascript
