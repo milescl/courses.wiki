@@ -17,6 +17,9 @@ Para un entorno Microsoft Windows, se debe agregar la carpeta a las variables de
 
 ![image](https://user-images.githubusercontent.com/109394677/205101987-63c8b46f-c76b-4582-9055-93c67e2a6024.png)
 
+Agrega la ruta en donde se ha extraído `Oracle Instant Client`, en la variable de entorno `PATH`
+
+![image](https://user-images.githubusercontent.com/109394677/205103106-4cc486d0-f351-4bea-960f-cb8014d5eb33.png)
 
 
 
