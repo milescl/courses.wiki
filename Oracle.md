@@ -65,5 +65,22 @@ Escribe la primera instrucción para comprobar que reconoce el módulo, y podrá
 
 ![image](https://user-images.githubusercontent.com/109394677/205108316-03552a7a-2ed0-4355-a46f-b5eefe32d1c1.png)
 
+El siguiente código, conecta a una base de datos, y extrae los registros de una tabla de usuario (La que debe existir previamente)
+
+```python
+import cx_Oracle
+import os
+
+os.environ['TNS_ADMIN'] = 'Z:/Wallet_DB20220530152721'
+conn = cx_Oracle.connect('admin', 'CLAVEBDD', 'db20220530152721_high')
+c = conn.cursor()
+c.execute('select * from usuarios')
+for row in c:
+    print(row)
+
+
+```
+
+![image](https://user-images.githubusercontent.com/109394677/205113555-752138fe-6bd1-4376-b3a4-6670d22bf905.png)
 
 ## Javascript
