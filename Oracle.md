@@ -48,6 +48,21 @@ python --version
 ```
 ![image](https://user-images.githubusercontent.com/109394677/205106391-7fe10a7d-2714-4d49-9447-f6d2fae50404.png)
 
- 
+ Instala la librería para Python `cx_Oracle`
+```bash
+conda install cx_Oracle --channel conda-forge -y
+```
+![image](https://user-images.githubusercontent.com/109394677/205107158-77f83571-3753-414c-b63a-3ec9b27f4a68.png)
+
+### Configuración de VSCode
+
+Ya está listo el entorno, para programar por medio de VSCode. Crea un `archivo.py`, y verifica que estás trabajando con la versión correspondiente de python, desde VSCode. 
+
+![image](https://user-images.githubusercontent.com/109394677/205107949-814766e4-dc0e-4ae6-9c39-f9086d2bbb32.png)
+
+Escribe la primera instrucción para comprobar que reconoce el módulo, y podrás comprobar que todo funciona correctamente. 
+
+![image](https://user-images.githubusercontent.com/109394677/205108316-03552a7a-2ed0-4355-a46f-b5eefe32d1c1.png)
+
 
 ## Javascript
