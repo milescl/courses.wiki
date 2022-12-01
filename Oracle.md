@@ -6,6 +6,10 @@ La siguiente imagen, describe la página de descarga del proveedor.
 
 ![image](https://user-images.githubusercontent.com/109394677/205098921-c9119c85-ba25-449c-a69c-9fd186a479a2.png)
 
+Haz click sobre la versión que deseas descargar, en este caso, descargaré la siguiente librería. 
+
+![image](https://user-images.githubusercontent.com/109394677/205130794-45c72c75-562e-4ba6-8a55-fb1bacb948a3.png)
+
 Una vez que se ha descargado la librería necesaria, descomprime el contenido en alguna carpeta de tu computador, que no contenga caracteres especiales, ni espacios. Por ejemplo: 
 
 ![image](https://user-images.githubusercontent.com/109394677/205130132-41aa0cf8-5f39-4b69-87fc-a0512205da59.png)
