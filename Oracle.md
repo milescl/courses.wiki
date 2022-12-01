@@ -62,7 +62,7 @@ Activa el nuevo entorno creado, por medio de:
 conda activate py311
 ```
 
-### Verifica que estás trabajando con la versión correspondiente: 
+#### Verifica que estás trabajando con la versión correspondiente: 
 
 ```bash
 python --version
@@ -75,7 +75,7 @@ conda install cx_Oracle --channel conda-forge -y
 ```
 ![image](https://user-images.githubusercontent.com/109394677/205107158-77f83571-3753-414c-b63a-3ec9b27f4a68.png)
 
-### Configuración de VSCode
+#### Configuración de VSCode
 
 Ya está listo el entorno, para programar por medio de VSCode. Crea un `archivo.py`, y verifica que estás trabajando con la versión correspondiente de python, desde VSCode. 
 
