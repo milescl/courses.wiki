@@ -24,7 +24,8 @@ Para trabajar con una base de datos oracle, se debe tener instaladas las librer�
 
 * es necesario agregar a la variable de entorno (PATH), del sistema operativo. Al final de la página de descarga, están las instrucciones de instalación. 
 
-Para un entorno Microsoft Windows, se debe agregar la carpeta a las variables de entorno PATH, dando click con el derecho, y luego propiedades. 
+Para un entorno Microsoft Windows, se debe agregar la carpeta a las variables de entorno PATH, dando click con el derecho, y luego propiedades.
+ 
 ![image](https://user-images.githubusercontent.com/109394677/205100907-d5f6aba1-b465-4e07-8d19-1be26b71b212.png)
 
 * A continuación
