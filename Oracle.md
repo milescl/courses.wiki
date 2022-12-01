@@ -21,6 +21,7 @@ Agrega la ruta en donde se ha extraído `Oracle Instant Client`, en la variable 
 
 ![image](https://user-images.githubusercontent.com/109394677/205103106-4cc486d0-f351-4bea-960f-cb8014d5eb33.png)
 
+Para que el terminal reconozca la nueva PATH, cierra el terminal, y abre nuevamente (Aunque sugiero cerrar VSCode, y abrir nuevamente).
 
 Cambia el Terminal que trae por defecto VSCode (powershell), por CMD, presionando las teclas CTRL+SHIFT+P, y escribe `>Terminal: Select Default Profile`, como indica la siguiente figura. 
 
