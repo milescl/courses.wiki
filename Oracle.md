@@ -22,7 +22,11 @@ Agrega la ruta en donde se ha extraído `Oracle Instant Client`, en la variable 
 ![image](https://user-images.githubusercontent.com/109394677/205103106-4cc486d0-f351-4bea-960f-cb8014d5eb33.png)
 
 
+Cambia el Terminal que trae por defecto VSCode (powershell), por CMD, presionando las teclas CTRL+SHIFT+P, y escribe `>Terminal: Select Default Profile`, como indica la siguiente figura. 
 
+![image](https://user-images.githubusercontent.com/109394677/205104243-ad9612b7-c442-4077-8109-759cb4cbc76b.png)
+
+![image](https://user-images.githubusercontent.com/109394677/205104501-ea15f255-9e7d-4c48-8cd0-c0dbd571d609.png)
 
 ## Python
 
