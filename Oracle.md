@@ -29,7 +29,9 @@ Para un entorno Microsoft Windows, se debe agregar la carpeta a las variables de
  
 ![image](https://user-images.githubusercontent.com/109394677/205100907-d5f6aba1-b465-4e07-8d19-1be26b71b212.png)
 
-* A continuación
+
+* A continuación, accede a la configuración avanzada del sistema. 
+
 
 ![image](https://user-images.githubusercontent.com/109394677/205101575-fcd37225-3467-4d49-bff0-ad6a3b2115e8.png)
 
