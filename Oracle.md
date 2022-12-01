@@ -29,6 +29,25 @@ Cambia el Terminal que trae por defecto VSCode (powershell), por CMD, presionand
 ![image](https://user-images.githubusercontent.com/109394677/205104501-ea15f255-9e7d-4c48-8cd0-c0dbd571d609.png)
 
 ## Python
+Por medio de Conda, crea un nuevo entorno, para trabajar con la arquitectura correspondiente. 
+```bash
+conda create -n py311 python=3.11 --channel conda-forge -y
+```
+![image](https://user-images.githubusercontent.com/109394677/205105637-b28e16b2-c600-41a2-9f04-714f358e3ea8.png)
 
+Activa el nuevo entorno creado, por medio de: 
+
+```bash
+conda activate py311
+```
+
+### Verifica que estás trabajando con la versión correspondiente: 
+
+```bash
+python --version
+```
+![image](https://user-images.githubusercontent.com/109394677/205106391-7fe10a7d-2714-4d49-9447-f6d2fae50404.png)
+
+ 
 
 ## Javascript
