@@ -24,7 +24,21 @@ Sincroniza la configuración de VSCode almacenada en Github. Si no existe, enton
 
 Al hacer click, entonces pedirá iniciar sesión para poder sincronizar las configuraciones seleccionadas. 
 \
-![image](https://user-images.githubusercontent.com/109394677/205336505-9155c9d6-30ba-40a8-afbb-c8e09ddf33b3.png)
+![image](https://user-images.githubusercontent.com/109394677/205336778-9d3be89d-2dad-4de8-a85c-2410a98d782f.png)
+
+\
+
+Puedes iniciar sesión con una cuenta Microsoft, o bien con Github. En este caso, accederemos con Github, para obtener todo el potencial de la cuenta. 
+
+![image](https://user-images.githubusercontent.com/109394677/205336974-0d569773-710f-4bac-b19d-db9d2c7cc93f.png)
+
+![image](https://user-images.githubusercontent.com/109394677/205337126-4ae5c571-7fba-4242-b464-61309b3a5bf1.png)
+
+
+![image](https://user-images.githubusercontent.com/109394677/205337431-e5f7df0c-f5f1-474a-9320-58955a537738.png)
+
+![image](https://user-images.githubusercontent.com/109394677/205337491-09d7b002-ecd9-4f0e-b4cf-8d463b0d7588.png)
+
 
 
 
