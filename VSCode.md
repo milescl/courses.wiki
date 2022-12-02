@@ -67,3 +67,13 @@ A continuación, se agregó un botón verde, en el costado inferior izquierdo de
 Crea un codespace, para algún repositorio local que tengas creado. Si no sabes cómo crear uno puedes ver CÓMO CREAR UN REPOSITORIO EN GITHUB (Próximamente). 
 Elige un repositorio Local, o bien escribe el nombre del Repositorio Remoto. En este caso, me conecto a milescl/. En tu caso, obtén el nombre de usuario que quieras clonar. github.com/_**NOMBREUSUARIO/**_
 ![image](https://user-images.githubusercontent.com/109394677/205341496-fb93f37d-a2d0-452d-9b8c-3b6b78c5327f.png)
+
+Selecciona el Branch (o rama), a la cual te quieras conectar. 
+
+![image](https://user-images.githubusercontent.com/109394677/205343144-4ebd71c5-de8a-40e8-a1e2-281c9adc897e.png)
+
+a continuación, elige la configuración de VM que quieras utilizar (RAM, CPU, etc). NOTA: Utiliza los recursos que necesites, parte con una configuración básica (2G RAM), Mientras más recursos utilices, más energía consumes. Piensa en el calentamiento global 
+
+**Mucho éxito!.**
+
+
