@@ -54,6 +54,9 @@ La herramienta Github Codespace, permite conectar y crear una máquina virtual, 
 ![image](https://user-images.githubusercontent.com/109394677/205338580-3605706c-ebd4-455b-b30a-135179fe3bf2.png)
 
 
+Una vez instalado, se agregó un nuevo ícono en la barra izquierda, como se puede apreciar en la siguiente imagen: 
+\
+![image](https://user-images.githubusercontent.com/109394677/205339145-814d0860-837c-4793-a28a-04c4766649f0.png)
 
 
 
