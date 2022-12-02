@@ -13,5 +13,9 @@ La opción -h, indica realizar una instalación Silenciosa.
 \Ejemplo: 
 ![image](https://user-images.githubusercontent.com/109394677/205334893-21f8dc59-bbd7-439a-a4cf-d06afa87e557.png)
 Acepta el contrato, presionando la tecla `y`, seguido de un `enter`
+Una vez instalado, ejecuta el programa desde el botón de inicio de windows.
+![image](https://user-images.githubusercontent.com/109394677/205335322-a3eea8f5-9ee9-449d-83ac-85accd5c7bda.png)
+
+
 \
 
