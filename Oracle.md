@@ -116,3 +116,10 @@ for row in c:
 
 
 # FAQ
+
+**Error ORA-00942**
+\
+![image](https://user-images.githubusercontent.com/109394677/205355697-212352b1-d698-428f-ba9f-f50041f7f732.png)
+
+Descripción: La tabla no existe en la base de datos
+Solución: Conecta a la base de datos (ej: SQLDeveloper), y crea la tabla requerida (usuarios). 
