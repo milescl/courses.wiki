@@ -19,3 +19,12 @@ Una vez instalado, ejecuta el programa desde el botón de inicio de windows.
 
 \
 
+Sincroniza la configuración de VSCode almacenada en Github. Si no existe, entonces creará la configuración que actualmente estamos creando.
+![image](https://user-images.githubusercontent.com/109394677/205336210-1aba3a46-0c61-4336-92ca-fb707113580d.png)
+
+Al hacer click, entonces pedirá iniciar sesión para poder sincronizar las configuraciones seleccionadas. 
+\
+![image](https://user-images.githubusercontent.com/109394677/205336505-9155c9d6-30ba-40a8-afbb-c8e09ddf33b3.png)
+
+
+
