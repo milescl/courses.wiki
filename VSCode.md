@@ -39,6 +39,21 @@ Puedes iniciar sesión con una cuenta Microsoft, o bien con Github. En este caso
 
 ![image](https://user-images.githubusercontent.com/109394677/205337491-09d7b002-ecd9-4f0e-b4cf-8d463b0d7588.png)
 
+## Extensiones
+Las extensiones, son programas que pueden ser añadidos a VSCode, para facilitar el desarrollo de sistemas, proporcionando herramientas como autocompletar, snippets (bloques de código), conexión a Base de Datos, etc. 
+
+Para acceder a las extensiones, debes hacer click en el siguiente botón de la barra de herramientas que está en el costado izquierdo de VSCode. 
+
+![image](https://user-images.githubusercontent.com/109394677/205338168-5109b5e9-2e95-4862-a9a5-5e74c16dd6f2.png)
+
+\
+
+### Github Codespace
+La herramienta Github Codespace, permite conectar y crear una máquina virtual, para la ejecución de código, desarrollo y testing. 
+
+![image](https://user-images.githubusercontent.com/109394677/205338580-3605706c-ebd4-455b-b30a-135179fe3bf2.png)
+
+
 
 
 
