@@ -64,5 +64,7 @@ A continuación, se agregó un botón verde, en el costado inferior izquierdo de
 
 ![image](https://user-images.githubusercontent.com/109394677/205340406-dc05d475-094d-41bf-aa1a-50ff4a4c730f.png)
 
+*Opción 1*: 
 Crea un codespace, para algún repositorio local que tengas creado. Si no sabes cómo crear uno puedes ver CÓMO CREAR UN REPOSITORIO EN GITHUB (Próximamente). 
-
+*Opción 2: Repositorio Remoto
+![image](https://user-images.githubusercontent.com/109394677/205341496-fb93f37d-a2d0-452d-9b8c-3b6b78c5327f.png)
