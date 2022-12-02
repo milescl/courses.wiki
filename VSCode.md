@@ -60,4 +60,9 @@ Una vez instalado, se agregó un nuevo ícono en la barra izquierda, como se pue
 
 Haz click en Remote Exporer, y luego inicia sesión en Github. 
 
+A continuación, se agregó un botón verde, en el costado inferior izquierdo de VSCode, para conectar o crear un codespace. 
+
+![image](https://user-images.githubusercontent.com/109394677/205340406-dc05d475-094d-41bf-aa1a-50ff4a4c730f.png)
+
+Crea un codespace, para algún repositorio local que tengas creado. Si no sabes cómo crear uno puedes ver CÓMO CREAR UN REPOSITORIO EN GITHUB (Próximamente). 
 
