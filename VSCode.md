@@ -56,7 +56,8 @@ La herramienta Github Codespace, permite conectar y crear una máquina virtual, 
 
 Una vez instalado, se agregó un nuevo ícono en la barra izquierda, como se puede apreciar en la siguiente imagen: 
 \
-![image](https://user-images.githubusercontent.com/109394677/205339145-814d0860-837c-4793-a28a-04c4766649f0.png)
+![image](https://user-images.githubusercontent.com/109394677/205339541-8e339e64-afe8-411d-8c80-23876b7a9964.png)
 
+Haz click en Remote Exporer, y luego inicia sesión en Github. 
 
 
