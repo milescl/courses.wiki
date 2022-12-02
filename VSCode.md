@@ -11,7 +11,7 @@ winget install Microsoft.VisualStudioCode -h
 \
 La opción -h, indica realizar una instalación Silenciosa.
 \Ejemplo: 
-![image](https://user-images.githubusercontent.com/109394677/205334603-3149c6b3-0cfd-4546-a274-35e6d312e79a.png)
+![image](https://user-images.githubusercontent.com/109394677/205334893-21f8dc59-bbd7-439a-a4cf-d06afa87e557.png)
 Acepta el contrato, presionando la tecla `y`, seguido de un `enter`
 \
 
