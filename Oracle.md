@@ -93,6 +93,15 @@ Escribe la primera instrucción para comprobar que reconoce el módulo, y podrá
 
 ![image](https://user-images.githubusercontent.com/109394677/205108316-03552a7a-2ed0-4355-a46f-b5eefe32d1c1.png)
 
+Descomprime el wallet que has descargado desde Oracle Cloud Database, en alguna carpeta de tu computador. En este caso, lo descomprimiré en una unidad de disco Z:
+![image](https://user-images.githubusercontent.com/109394677/206014704-31851ba2-6dc3-4058-81d2-ac61478f66c8.png)
+
+Edita el archivo SQLNET.ORA, y cambia la ruta en donde se encuentra el directorio WALLET (El que se descomprimió anteriormente). Recuerda reemplazar los BackSlashes, por Slashes
+
+![image](https://user-images.githubusercontent.com/109394677/206014965-b53babfe-cffd-4ad3-bbb7-f74df71a3767.png)
+
+
+
 El siguiente código, conecta a una base de datos, y extrae los registros de una tabla de usuario (La que debe existir previamente)
 
 ```python
