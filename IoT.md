@@ -51,6 +51,9 @@ si todo va correcto, entonces debería aparecer algo similar a
 ![image](https://user-images.githubusercontent.com/109394677/206007913-95d8114b-24d4-4dea-a5fe-39f710ea6b86.png)
 
 Si no reconoce el puerto COM, entonces no has cargado los drivers UART (ver más arriba). Intenta reiniciar el computador, y verificar que se ha instalado correctamente la placa, desde el administrador de dispositivos. 
+/
+![image](https://user-images.githubusercontent.com/109394677/206010741-b078749b-75ea-429b-a2b8-83cbf6288606.png)
+
 
 A continuación, escribe el siguiente código en arduino
 ```c
@@ -68,6 +71,9 @@ void loop() {
   
 }
 ```
+
+Compila el proyecto, y cárgalo en la placa. Inmediatamente después de presionar el botón SUBIR, presiona el botón BOOT de la placa de desarrollo, sin soltar, hasta que haya cargado el proyecto a la placa. El LED conectado en el puerto G2, comenzará a parpadear. 
+
 
 
 
