@@ -14,4 +14,31 @@ En este ejemplo, utilizaremos CP2102, el cual su respectivo driver, puede ser de
 
 
 
+PAra el gestor de Tarjetas, puedes copiar la URL desde el fabricante [ESPRESSIF](https://espressif-docs.readthedocs-hosted.com/projects/arduino-esp32/en/latest/installing.html)
+/
+O bien, copiando la siguiente URL
+```code
+https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json
+```
+
+![image](https://user-images.githubusercontent.com/109394677/206005638-53f21833-5be1-41a3-a524-bf54afa7ac28.png)
+
+
+Pega la URL, en el gestor de tarjetas del software de Arduino. 
+
+![image](https://user-images.githubusercontent.com/109394677/206005874-05b26c17-3252-4af3-b542-b2927caad6a2.png)
+
+Realiza la instalación de placas adicionales, 
+
+![image](https://user-images.githubusercontent.com/109394677/206006256-c4e77be0-a445-4b3c-b00c-a40a850de112.png)
+
+Escribe esp-32 en el cuadro de búsqueda, y si todo va bien, aparecerá la opción de instalar las placas. 
+
+![image](https://user-images.githubusercontent.com/109394677/206006616-25a20484-d83b-41d5-a4df-6ec8929bf1e4.png)
+
+Una vez que ha finalizado la instalación, selecciona la versión de tu placa, desde: 
+
+
+
+
 
