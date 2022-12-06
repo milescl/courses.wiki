@@ -37,9 +37,14 @@ Escribe esp-32 en el cuadro de búsqueda, y si todo va bien, aparecerá la opci�
 ![image](https://user-images.githubusercontent.com/109394677/206006616-25a20484-d83b-41d5-a4df-6ec8929bf1e4.png)
 
 Una vez que ha finalizado la instalación, selecciona la versión de tu placa, desde: 
+Para esta versión de placa, utilizaremos WEMOS LOLIN32, como indica la siguiente figura.
 
+![image](https://user-images.githubusercontent.com/109394677/206014052-92cecdf1-a6c0-4547-9b2a-12672f89aeaf.png)
+
+Si tienes otra versión, intenta con la siguiente: 
 
 ![image](https://user-images.githubusercontent.com/109394677/206007382-ab690809-3beb-4c55-b43a-710bf936296f.png)
+
 
 A continuación, selecciona el puerto que está utilizando la placa de desarrollo. 
 
@@ -74,6 +79,8 @@ void loop() {
 
 Compila el proyecto, y cárgalo en la placa. Inmediatamente después de presionar el botón SUBIR, presiona el botón BOOT de la placa de desarrollo, sin soltar, hasta que haya cargado el proyecto a la placa. El LED conectado en el puerto G2, comenzará a parpadear. 
 
+
+![image](https://user-images.githubusercontent.com/109394677/206013854-4685bd13-1416-46b7-8d7b-f28226ae4e28.png)
 
 
 
