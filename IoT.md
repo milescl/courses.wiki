@@ -39,6 +39,37 @@ Escribe esp-32 en el cuadro de búsqueda, y si todo va bien, aparecerá la opci�
 Una vez que ha finalizado la instalación, selecciona la versión de tu placa, desde: 
 
 
+![image](https://user-images.githubusercontent.com/109394677/206007382-ab690809-3beb-4c55-b43a-710bf936296f.png)
+
+A continuación, selecciona el puerto que está utilizando la placa de desarrollo. 
+
+![image](https://user-images.githubusercontent.com/109394677/206007727-da3ad6c9-6f00-4a59-9a5c-fd76398e49fa.png)
+
+
+si todo va correcto, entonces debería aparecer algo similar a 
+
+![image](https://user-images.githubusercontent.com/109394677/206007913-95d8114b-24d4-4dea-a5fe-39f710ea6b86.png)
+
+Si no reconoce el puerto COM, entonces no has cargado los drivers UART (ver más arriba). Intenta reiniciar el computador, y verificar que se ha instalado correctamente la placa, desde el administrador de dispositivos. 
+
+A continuación, escribe el siguiente código en arduino
+```c
+void setup() {
+  // put your setup code here, to run once:
+  pinMode(2, OUTPUT);
+}
+
+void loop() {
+  // put your main code here, to run repeatedly:
+  digitalWrite(2,HIGH);
+  delay(1000);
+  digitalWrite(2,LOW);
+  delay(1000);
+  
+}
+```
+
+
 
 
 
