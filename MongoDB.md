@@ -35,7 +35,7 @@ db.example.aggregate[
     {$match : { ...PARAMS... } },
     {$group : { ...PARAMS... } },
     {$sort : { ...PARAMS... } },
-    { NUEVOCAMPO : {$sum : {"$campo1","$campo2"} } }
+    { NUEVOCAMPO : {$sum : "$campo1" } }
 ]
 
 ```
