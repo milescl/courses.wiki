@@ -32,7 +32,9 @@ Agrupar:
 
 ```javascript
 db.example.aggregate[
-
+    {$match : { ...PARAMS... } },
+    {$group : { ...PARAMS... } },
+    {$sort : { ...PARAMS... } },
 ]
 
 ```
