@@ -35,9 +35,10 @@ db.example.aggregate[
     {$match : { ...PARAMS... } },
     {$group : { ...PARAMS... } },
     {$sort : { ...PARAMS... } },
+    { NUEVOCAMPO : {$sum : {"$campo1","$campo2"} } }
 ]
 
 ```
 
 Mayor información, directamente desde la página [mongodb.com](https://www.mongodb.com/docs/manual/aggregation/)
-Artículo relacionado en [medium.com](https://medium.com/@dcortes.net/agregaciones-y-tuber%C3%ADas-en-mongo-db-aggregation-operations-67adb83080d0)
+Artículo relacionado en [medium.com](https://medium.com/@dcortes.net/agregaciones-y-tuber%C3%ADas-en-mongo-db-aggregation-operations-67adb83080d0), además de [DigitalOcean](https://www.digitalocean.com/community/tutorials/how-to-use-aggregations-in-mongodb)
