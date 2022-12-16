@@ -36,3 +36,6 @@ db.example.aggregate[
 ]
 
 ```
+
+Mayor información, directamente desde la página (mongodb.com)[https://www.mongodb.com/docs/manual/aggregation/]
+Artículo relacionado en (medium.com)[https://medium.com/@dcortes.net/agregaciones-y-tuber%C3%ADas-en-mongo-db-aggregation-operations-67adb83080d0]
