@@ -33,7 +33,7 @@ Establece la conexión a la base de datos con MongoDB
 3.4 Atlas <br>
 4. Comandos MongoDB <br>
     4.1 Base de Datos <br>
-        4.1.1 Crear/Cambiar Base de Datos en uso: use('nombrebasedato') <br>
+        4.1.1 Crear/Cambiar Base de Datos en uso: ```code use('nombrebasedato') ``` <br>
         4.1.2 Listar Base de datos: show databases, show dbs <br>
         4.1.2 Borrar Base de Datos: db.drop() <br>
     4.2 Colecciones: <br>
