@@ -33,31 +33,31 @@ Establece la conexión a la base de datos con MongoDB
 3.4 Atlas <br>
 4. Comandos MongoDB <br>
     4.1 Base de Datos <br>
-        4.1.1 Crear/Cambiar Base de Datos en uso: ```code use('nombrebasedato') ``` <br>
-        4.1.2 Listar Base de datos: show databases, show dbs <br>
-        4.1.2 Borrar Base de Datos: db.drop() <br>
+        4.1.1 Crear/Cambiar Base de Datos en uso: ``` use('nombrebasedato') ``` <br>
+        4.1.2 Listar Base de datos: ```show databases```, ```show dbs``` <br>
+        4.1.2 Borrar Base de Datos: ```db.drop()``` <br>
     4.2 Colecciones: <br>
-        4.2.1 Crear una Colección: db.createCollection('nombrecoleccion'); <br>
-        4.2.2 Borrar una Colección: db.nombrecoleccion.drop(); <br>
-        4.2.3 Listar colecciones: show collections; <br>
+        4.2.1 Crear una Colección: ```db.createCollection('nombrecoleccion');``` <br>
+        4.2.2 Borrar una Colección: ```db.nombrecoleccion.drop();``` <br>
+        4.2.3 Listar colecciones: ```show collections;``` <br>
     4.3 Documentos <br>
         4.3.1 Insertar <br>
-            4.3.1.1 Un Documento: db.nombrecoleccion.insertOne({'nombre':'juan', 'apellido':'perez'}); <br>
-            4.3.1.2 Varios Documentos: db.nombrecoleccion.insertMany([{'nombre':'abc'},{'nombre':'def'}]); <br>
+            4.3.1.1 Un Documento: ```db.nombrecoleccion.insertOne({'nombre':'juan', 'apellido':'perez'});``` <br>
+            4.3.1.2 Varios Documentos: ```db.nombrecoleccion.insertMany([{'nombre':'abc'},{'nombre':'def'}]);``` <br>
         4.3.2 Listar (equivalente en SQL select * from basedatos)  <br>
-            4.3.2.1 Todos los Documentos: db.nombrecoleccion.find() <br>
+            4.3.2.1 Todos los Documentos: ``` db.nombrecoleccion.find() ``` <br>
             4.3.2.2 Filtrar documentos <br>
-                -Un(os) Documento(s) (en SQL: ...where nombre='juan'): db.nombrecoleccion.find({'nombre':'juan'}) <br>
+                -Un(os) Documento(s) (en SQL: ...where nombre='juan'): ``` db.nombrecoleccion.find({'nombre':'juan'}) ``` <br>
                 - Condiciones  (en SQL, ...where edad < 10, >, <=, >=, <>, etc  ): <br>
-                    db.nombrecoleccion.find({'edad': {$lt:18} }) <br>
-                    $lt : Less Than (Menores que) <br>
-                    $lte: Less Than and Equals (Menores o iguales a) <br>
-                    $gt : Greater Than (Mayores que) <br>
-                    $gte: Greater than and Equals (Mayores o igual que) <br>
-                    $eg : Equals (Es igual a) <br>
-                    $ne : Not Equal (No es igual a) <br>
-                    $in   : Buscar en Array (ej: SELECT * from personas where rut IN [123,456,789]) <br>
-                    $nin      : No existe en el array (ej: SELECT * from personas where rut NOT IN [123,456,789]) <br>
+                    ``` db.nombrecoleccion.find({'edad': {$lt:18} }) ``` <br>
+                    **$lt** : Less Than (Menores que) <br>
+                    **$lte**: Less Than and Equals (Menores o iguales a) <br>
+                    **$gt** : Greater Than (Mayores que) <br>
+                    **$gte**: Greater than and Equals (Mayores o igual que) <br>
+                    **$eg** : Equals (Es igual a) <br>
+                    **$ne** : Not Equal (No es igual a) <br>
+                    **$in**   : Buscar en Array (ej: SELECT * from personas where rut IN [123,456,789]) <br>
+                    **$nin**      : No existe en el array (ej: SELECT * from personas where rut NOT IN [123,456,789]) <br>
 
 
 # Aggregation
