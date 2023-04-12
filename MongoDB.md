@@ -68,6 +68,15 @@ Selecciona la opción LOAD SAMPLE
 
 ![imagen](https://user-images.githubusercontent.com/109394677/231555251-19c42a26-bf8d-4056-ace1-c485c600d37a.png)
 
+### Instrucciones
+1. Lista las bases de datos de ejemplo que han sido cargadas. 
+2. Utiliza la base de datos de Airbnb.
+3. Lista los siguientes documentos: 
+* Todos las casas que están en arriendo en Brasil.
+* Lista todos las propiedades que no cuesten más de 200 usd.
+* lista todas las propiedades que tengan 1 baño. 
+* Lista las propiedades que tengan más de 2 habitaciones. 
+* Lista las propiedades que tengan al menos 3 camas.  
 
 # Aggregation
 MongoDB Aggregation framework
