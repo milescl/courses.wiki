@@ -24,14 +24,13 @@ Establece la conexión a la base de datos con MongoDB
 
 # Comandos para MongoDB
 
-Qué hemos visto hasta el momento?
 1. Instalación Local de MongoDB
 2. Uso de MongoDB Atlas
 3. Métodos de Conexión: 
-    3.1 Compass
-    3.2 mongosh (shell)
-    3.3 VSCode
-    3.4 Atlas
+3.1 Compass
+3.2 mongosh (shell)
+3.3 VSCode
+3.4 Atlas
 4. Comandos MongoDB
     4.1 Base de Datos
         4.1.1 Crear/Cambiar Base de Datos en uso: use('nombrebasedato')
