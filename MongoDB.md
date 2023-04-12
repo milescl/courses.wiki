@@ -59,6 +59,15 @@ Establece la conexión a la base de datos con MongoDB
                     **$in**   : Buscar en Array (ej: SELECT * from personas where rut IN [123,456,789]) <br>
                     **$nin**      : No existe en el array (ej: SELECT * from personas where rut NOT IN [123,456,789]) <br>
 
+## Actividad Práctica de Consultas
+1. Desde MongoDB Atlas, cargar la base de datos de ejemplo, de AIRBNB, como muestra la siguiente figura. 
+
+![imagen](https://user-images.githubusercontent.com/109394677/231554919-8dc7b16f-c111-4bbc-a0ee-090749fa52ae.png)
+
+Selecciona la opción LOAD SAMPLE
+
+![imagen](https://user-images.githubusercontent.com/109394677/231555251-19c42a26-bf8d-4056-ace1-c485c600d37a.png)
+
 
 # Aggregation
 MongoDB Aggregation framework
