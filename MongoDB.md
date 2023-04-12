@@ -22,6 +22,45 @@ Establece la conexión a la base de datos con MongoDB
 
 ![imagen](https://user-images.githubusercontent.com/109394677/208175439-042b81af-3af5-4191-83b9-4603ca0b3ae7.png)
 
+# Comandos para MongoDB
+
+Qué hemos visto hasta el momento?
+1. Instalación Local de MongoDB
+2. Uso de MongoDB Atlas
+3. Métodos de Conexión: 
+    3.1 Compass
+    3.2 mongosh (shell)
+    3.3 VSCode
+    3.4 Atlas
+4. Comandos MongoDB
+    4.1 Base de Datos
+        4.1.1 Crear/Cambiar Base de Datos en uso: use('nombrebasedato')
+        4.1.2 Listar Base de datos: show databases, show dbs
+        4.1.2 Borrar Base de Datos: db.drop()
+    4.2 Colecciones:
+        4.2.1 Crear una Colección: db.createCollection('nombrecoleccion');
+        4.2.2 Borrar una Colección: db.nombrecoleccion.drop();
+        4.2.3 Listar colecciones: show collections;
+    4.3 Documentos
+        4.3.1 Insertar
+            4.3.1.1 Un Documento: db.nombrecoleccion.insertOne({'nombre':'juan', 'apellido':'perez'});
+            4.3.1.2 Varios Documentos: db.nombrecoleccion.insertMany([{'nombre':'abc'},{'nombre':'def'}]);
+        4.3.2 Listar (equivalente en SQL select * from basedatos) 
+            4.3.2.1 Todos los Documentos: db.nombrecoleccion.find() 
+            4.3.2.2 Filtrar documentos
+                -Un(os) Documento(s) (en SQL: ...where nombre='juan'): db.nombrecoleccion.find({'nombre':'juan'})
+                - Condiciones  (en SQL, ...where edad < 10, >, <=, >=, <>, etc  ): 
+                    db.nombrecoleccion.find({'edad': {$lt:18} })
+                    $lt : Less Than (Menores que)
+                    $lte: Less Than and Equals (Menores o iguales a)
+                    $gt : Greater Than (Mayores que)
+                    $gte: Greater than and Equals (Mayores o igual que)
+                    $eg : Equals (Es igual a)
+                    $ne : Not Equal (No es igual a)
+                    $in   : Buscar en Array (ej: SELECT * from personas where rut IN [123,456,789])
+                    $nin      : No existe en el array (ej: SELECT * from personas where rut NOT IN [123,456,789])
+
+
 # Aggregation
 MongoDB Aggregation framework
 \
