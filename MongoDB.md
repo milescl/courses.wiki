@@ -18,6 +18,7 @@ mongodb+srv://**ELUSUARIO**:**LACLAVE**@cluster0.**TUSERVIDOR**.mongodb.net/
 
 
 Establece la conexión a la base de datos con MongoDB
+
 ![imagen](https://user-images.githubusercontent.com/109394677/208174855-cfc9c8bb-d4f1-40a7-bbdb-8d24575d74a0.png)
 
 ![imagen](https://user-images.githubusercontent.com/109394677/208175439-042b81af-3af5-4191-83b9-4603ca0b3ae7.png)
@@ -31,11 +32,13 @@ Posteriormente, descomprimir el archivo descargado, en alguna carpeta. Ejemplo:
 
 ![image](https://user-images.githubusercontent.com/109394677/233155071-074eb613-ee56-4db3-8bd9-175cd9be8f3a.png)
 
+
 Una vez que se ha descomprimido en la carpeta, ingresar a la carpeta bin, que es en donde se encuentra el ejecutable mongosh.exe, y copia la ruta. 
 
 ![image](https://user-images.githubusercontent.com/109394677/233155306-ce2722c0-d8ec-4404-a889-44e1265149b5.png)
 
 Agrega la ruta, a la **variable de entorno PATH**, del equipo. Para ello, desde el explorador de archivos, haz click con el botón derecho, sobre ESTE EQUIPO, y luego propiedades. 
+
 ![image](https://user-images.githubusercontent.com/109394677/233155627-f2e51556-857c-4a47-bb6d-4d2804d3d659.png)
 
 Posteriormente, accede a la configuración avanzada del sistema. 
@@ -92,6 +95,25 @@ Crea una nueva, y pega la ruta en donde se encuentra la carpeta bin de mongosh. 
                     **$ne** : Not Equal (No es igual a) <br>
                     **$in**   : Buscar en Array (ej: SELECT * from personas where rut IN [123,456,789]) <br>
                     **$nin**      : No existe en el array (ej: SELECT * from personas where rut NOT IN [123,456,789]) <br>
+
+
+Utilización de AND / OR
+Por defecto, al realizar la siguiente consulta. Ejemplo: 
+```
+use sample_airbnb;
+db.listingsAndReviews.find({'minimum_nights':'2', 'property_type':'House'}).limit(1);
+```
+Listará todas las propiedades, en donde el mínimo de noches sea 2, y además, el tipo de propiedad sea 'House'.
+Nótese, que esto es un AND, por lo cual otra forma de poder escribirlo, sería con la sintaxis: 
+```
+db.nombredelacoleccion.find({$and : [{'CAMPO1','VALOR1'},{'CAMPO2':'VALOR2'}] });
+```
+para lo cual, en el ejemplo de sample_airbnb, sería de la siguiente manera: 
+````
+use sample_airbnb;
+db.listingsAndReviews.find({$and : [{'minimum_nights':'2'}, {'property_type':'House'}] }.limit(1);
+```
+La sintaxis de or, sería similar al anterior, cambiando el término $and por $or
 
 ## Actividad Práctica de Consultas
 1. Desde MongoDB Atlas, cargar la base de datos de ejemplo, de AIRBNB, como muestra la siguiente figura. 
