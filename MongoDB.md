@@ -103,16 +103,21 @@ Por defecto, al realizar la siguiente consulta. Ejemplo:
 use sample_airbnb;
 db.listingsAndReviews.find({'minimum_nights':'2', 'property_type':'House'}).limit(1);
 ```
+
 Listará todas las propiedades, en donde el mínimo de noches sea 2, y además, el tipo de propiedad sea 'House'.
-Nótese, que esto es un AND, por lo cual otra forma de poder escribirlo, sería con la sintaxis: 
+Nótese, que esto es un AND, por lo cual otra forma de poder escribirlo, sería con la sintaxis:
+ 
 ```
 db.nombredelacoleccion.find({$and : [{'CAMPO1','VALOR1'},{'CAMPO2':'VALOR2'}] });
 ```
+
 para lo cual, en el ejemplo de sample_airbnb, sería de la siguiente manera: 
-````
+
+```
 use sample_airbnb;
 db.listingsAndReviews.find({$and : [{'minimum_nights':'2'}, {'property_type':'House'}] }.limit(1);
 ```
+
 La sintaxis de or, sería similar al anterior, cambiando el término $and por $or
 
 ## Actividad Práctica de Consultas
