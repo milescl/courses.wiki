@@ -22,6 +22,40 @@ Establece la conexión a la base de datos con MongoDB
 
 ![imagen](https://user-images.githubusercontent.com/109394677/208175439-042b81af-3af5-4191-83b9-4603ca0b3ae7.png)
 
+# Integrar MongoDB Shell para Visual Studio. 
+En primer lugar, realizar la descarga de mongosh, desde [MongoDB Shell](https://www.mongodb.com/try/download/shell)
+
+![image](https://user-images.githubusercontent.com/109394677/233154812-403e95cb-d08d-4504-9ffd-973e75056406.png)
+
+Posteriormente, descomprimir el archivo descargado, en alguna carpeta. Ejemplo: 
+
+![image](https://user-images.githubusercontent.com/109394677/233155071-074eb613-ee56-4db3-8bd9-175cd9be8f3a.png)
+
+Una vez que se ha descomprimido en la carpeta, ingresar a la carpeta bin, que es en donde se encuentra el ejecutable mongosh.exe, y copia la ruta. 
+
+![image](https://user-images.githubusercontent.com/109394677/233155306-ce2722c0-d8ec-4404-a889-44e1265149b5.png)
+
+Agrega la ruta, a la **variable de entorno PATH**, del equipo. Para ello, desde el explorador de archivos, haz click con el botón derecho, sobre ESTE EQUIPO, y luego propiedades. 
+![image](https://user-images.githubusercontent.com/109394677/233155627-f2e51556-857c-4a47-bb6d-4d2804d3d659.png)
+
+Posteriormente, accede a la configuración avanzada del sistema. 
+
+![image](https://user-images.githubusercontent.com/109394677/233155967-807fbd0b-6a94-412e-ad12-89794ed2eedf.png)
+
+Una vez realizado lo anterior, acceder a las variables de entorno. 
+
+![image](https://user-images.githubusercontent.com/109394677/233156452-2586eb85-1216-4a97-850e-7b20d2429e77.png)
+
+Selecciona la variable PATH, y luego presiona EDITAR. 
+
+![image](https://user-images.githubusercontent.com/109394677/233156606-6ac3598b-2483-4477-a6f4-78efcd046832.png)
+
+Crea una nueva, y pega la ruta en donde se encuentra la carpeta bin de mongosh. Por ejemplo: 
+
+![image](https://user-images.githubusercontent.com/109394677/233156830-651f7792-4181-40f9-94f5-f472cf30292a.png)
+
+
+
 # Comandos para MongoDB
 
 1. Instalación Local de MongoDB <br>
