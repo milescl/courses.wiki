@@ -1,12 +1,13 @@
 # VARRAY
 ```sql
+SET SERVEROUTPUT ON
 DECLARE
     -- DECLARAR TIPO VARRAY
-    TYPE arr_porc_movilizacion IS VARRAY(5) OF NUMBER;
-    -- DECLARAR VARIABLE
-    porc_movilizacion arr_porc_movilizacion;
+    TYPE arr_porc_movilizacion IS VARRAY(3) OF NUMBER(10,2);
+    -- DECLARAR VARIABLE E INICIALIZAR
+    porc_movilizacion arr_porc_movilizacion := arr_porc_movilizacion(TO_NUMBER('0,05'),TO_NUMBER('0,03'));
 BEGIN
-    --INICIALIZAR ARRAY CON VALORES
-    porc_movilizacion := arr_porc_movilizacion(0.05,0.02,0.03,0.05,0.07);
+    --IMPRIMIR EL PRIMER ELEMENTO
+    dbms_output.put_line(porc_movilizacion(1));
 END;
 ```
