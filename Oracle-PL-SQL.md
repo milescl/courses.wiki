@@ -1,5 +1,5 @@
 # VARRAY
-```code
+```sql
 DECLARE
 -- DECLARAR TIPO VARRAY
 TYPE arr_porc_movilizacion IS VARRAY(5) OF NUMBER;
