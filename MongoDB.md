@@ -174,7 +174,9 @@ winget install Microsoft.VisualStudioCode
 3. Abrir VSCode, y crear una carpeta (vacìa). 
 4. Abrir un terminal CTRL+SHIFT+ñ
 5. Inicializa el repositorio npm a utilizar, por medio de: 
+´´´bash
 npm init -y
+´´´
 6. Instala los siguientes elementos, para utilizar prisma. 
 npm install prisma typescript ts-node @types/node --save-dev
 7. Inicializa Typescript, por medio de. 
