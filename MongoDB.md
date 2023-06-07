@@ -174,23 +174,37 @@ winget install Microsoft.VisualStudioCode
 3. Abrir VSCode, y crear una carpeta (vacìa). 
 4. Abrir un terminal CTRL+SHIFT+ñ
 5. Inicializa el repositorio npm a utilizar, por medio de: 
-´´´bash
+```bash
 npm init -y
-´´´
+```
 6. Instala los siguientes elementos, para utilizar prisma. 
+```bash
 npm install prisma typescript ts-node @types/node --save-dev
+```
 7. Inicializa Typescript, por medio de. 
+```bash
 npx tsc --init
+```
 8. Inicializa Prisma, por medio de
+```bash
 npx prisma
+```
 9. Crea un proyecto prisma, por medio de:
+```bash
 npx prisma init
+```
 10.- Añade el string de conexiòn de mongo db, al archivo llamado .env
+```javascript
 DATABASE_URL="mongodb+srv://USUARIO:CLAVEDEBDD@cluster0.SERVIDOR.mongodb.net/LABASE"
+```
 11.- Desde el archivo schema.prisma, modifica el provider a mongodb
+```javascript
 datasource db {
   provider = "mongodb"
   url      = env("DATABASE_URL")
 }
+```
 12.- Ejecuta el comando siguiente, para conectar a la base de datos, y obtener el, modelo
+```bash
 npx prisma db pull
+```
