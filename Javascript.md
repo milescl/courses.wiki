@@ -8,7 +8,7 @@
 ```bash
 npx create-next-app myproject
 ```
-NOTA: Si ya tienes un proyecto creado, puedes integrar con los siguientes comandos.
+**NOTA**: Si ya tienes un proyecto creado, puedes integrar prisma, con los siguientes pasos del documento.
 ## Conectar a base de datos MongoDB. 
 1. Ejecutar los comandos descritos en la sección [Utilizando Prisma](https://github.com/milescl/courses/wiki/MongoDB#utilizando-prisma)
 2. Una vez que hayas obtenido el modelo (Schema), debes generar el cliente de conexión, dentro de tu carpeta de proyecto NextJS
