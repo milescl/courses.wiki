@@ -37,3 +37,7 @@ myproject
     └───products 
         └───page.js 
 ```
+5. En el archivo page.js, invocaremos la función creada en el punto número 3, por medio de las siguientes instrucciones: 
+```js
+
+```
