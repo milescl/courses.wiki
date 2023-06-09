@@ -8,3 +8,8 @@
 ```bash
 npx prisma generate
 ```
+3. A continuación, crea un archivo de conexión para el cliente. por ejemplo, puedes crear la carpeta **db/index.js**
+```javacript
+import { PrismaClient } from '@prisma/client'
+const prisma = new PrismaClient()
+```
