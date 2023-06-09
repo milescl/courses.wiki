@@ -41,3 +41,18 @@ myproject
 ```js
 
 ```
+6. Desde el archivo principal app/page.js, pega el contenido que llamará a la API creada.
+```js
+export default async function Home() {
+  const products = await fetch('/api/products');
+  return (
+    <main className="">
+      {products.map(
+        (productElement, index) => {
+            return(<h1 key={index}>{productElement.name}</h1>)
+        }
+      )}
+    </main>
+  )
+}
+```
