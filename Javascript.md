@@ -1,6 +1,6 @@
 # Qué es Javascript
 
-# NextJS
+# NextJS &#10003;
 1. Para crear un proyecto con NextJS, debes tener instalado [NodeJS](https://nodejs.org/en)
 2. Desde VSCode, abre una carpeta vacía desde tu computador, haciendo click en FILE -> OPEN FOLDER.
 3. Abre un terminal, presionando las teclas <kbd>CTRL</kbd>+<kbd>SHIFT</kbd>+<kbd>ñ</kbd>
@@ -8,8 +8,8 @@
 ```bash
 npx create-next-app myproject
 ```
-**NOTA**: Si ya tienes un proyecto creado, puedes integrar prisma, con los siguientes pasos del documento.
-## Conectar a base de datos MongoDB. 
+**NOTA**&#10071;: Si ya tienes un proyecto creado, puedes integrar prisma, con los siguientes pasos del documento.
+## Conectar a base de datos MongoDB &#128142;. 
 1. Ejecutar los comandos descritos en la sección [Utilizando Prisma](https://github.com/milescl/courses/wiki/MongoDB#utilizando-prisma)
 2. Una vez que hayas obtenido el modelo (Schema), debes generar el cliente de conexión, dentro de tu carpeta de proyecto NextJS
 ```bash
@@ -30,3 +30,10 @@ export const getProducts = async () => {
 ```
 Si estás utilizando una base de datos relacional, el comando de búsqueda, es el mismo. 
 
+4. Crea una API, en nextJS. Para ello, crea la siguiente estructura de carpetas: 
+```
+myproject
+└───api
+    └───products 
+        └───page.js 
+```
