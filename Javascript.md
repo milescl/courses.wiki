@@ -1,7 +1,14 @@
 # Qué es Javascript
 
 # NextJS
-
+1. Para crear un proyecto con NextJS, debes tener instalado [NodeJS](https://nodejs.org/en)
+2. Desde VSCode, abre una carpeta vacía desde tu computador, haciendo click en FILE -> OPEN FOLDER.
+3. Abre un terminal, presionando las teclas <kbd>CTRL</kbd>+<kbd>SHIFT</kbd>+<kbd>ñ</kbd>
+4. Para crear un proyecto con NextJS, ejecuta desde el terminal
+```bash
+npx create-next-app myproject
+```
+NOTA: Si ya tienes un proyecto creado, puedes integrar con los siguientes comandos.
 ## Conectar a base de datos MongoDB. 
 1. Ejecutar los comandos descritos en la sección [Utilizando Prisma](https://github.com/milescl/courses/wiki/MongoDB#utilizando-prisma)
 2. Una vez que hayas obtenido el modelo (Schema), debes generar el cliente de conexión, dentro de tu carpeta de proyecto NextJS
