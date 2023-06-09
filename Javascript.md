@@ -9,8 +9,7 @@
 npx prisma generate
 ```
 3. A continuación, crea un archivo de conexión para el cliente. por ejemplo, puedes crear la carpeta **db/index.js**, con el siguiente contenido de ejemplo, para obtener la colección 'products' (Debes tener creada la colección o tabla en la base de datos)
-```javacript
-
+```js
 import { PrismaClient } from '@prisma/client';
 const prisma = new PrismaClient();
 
