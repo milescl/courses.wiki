@@ -90,3 +90,5 @@ export default function Home() {
   )
 }
 ```
+
+Puedes descargar el proyecto de ejemplo, en el repositorio [nextjs-prisma-mongodb-starter](https://github.com/milescl/nextjs-prisma-mongodb-starter)
