@@ -21,11 +21,22 @@ import { PrismaClient } from '@prisma/client';
 const prisma = new PrismaClient();
 
 export const getProducts = async () => {
-    const products = await prisma.products.findMany();
-    console.log(products);
-    await prisma.$disconnect();
-    return(products);
+
+    try {
+        const allElement = await prisma.products.findMany()
+        await prisma.$disconnect()
+        console.log(allElement)
+        return allElement
+    } catch (error) {
+        console.error(error)
+        await prisma.$disconnect()
+        process.exit(1)
+    } finally {
+        await prisma.$disconnect()
+    }
+
 }
+
 
 ```
 Si estás utilizando una base de datos relacional, el comando de búsqueda, es el mismo. 
@@ -39,24 +50,20 @@ myproject
 ```
 5. En el archivo api/products/route.js, invocaremos la función creada en el punto número 3, por medio de las siguientes instrucciones: 
 ```js
-import { PrismaClient } from '@prisma/client';
-const prisma = new PrismaClient();
+import {getProducts} from '../../../db'
 
-export async function getProducts() {
-    const products = await prisma.products.findMany()
-    console.log(products)
-  }
-  
-  getProducts()
-    .then(async () => {
-      await prisma.$disconnect()
-    })
-    .catch(async (e) => {
-      console.error(e)
-      await prisma.$disconnect()
-      process.exit(1)
-    })
-
+import { NextResponse } from 'next/server';
+ 
+export async function GET() {
+  const results = await getProducts().catch(e => {
+    console.log(e);
+    return [];
+    });
+ return NextResponse.json({
+    message: 'Products',
+    data: results
+});
+}
 ```
 6. Desde el archivo principal app/page.js, pega el contenido que llamará a la API creada.
 ```js
