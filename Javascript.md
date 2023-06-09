@@ -8,6 +8,7 @@
 ```bash
 npx create-next-app myproject
 ```
+Puedes ver el proceso completo, en el [SIGUIENTE ENLACE](https://github.com/milescl/nextjs-boilerplate#c%C3%B3mo-crear-un-proyecto-desde-cero)
 **NOTA**&#10071;: Si ya tienes un proyecto creado, puedes integrar prisma, con los siguientes pasos del documento.
 ## Conectar a base de datos MongoDB &#128142;. 
 1. Ejecutar los comandos descritos en la sección [Utilizando Prisma](https://github.com/milescl/courses/wiki/MongoDB#utilizando-prisma)
