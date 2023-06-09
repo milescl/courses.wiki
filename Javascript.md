@@ -35,7 +35,7 @@ Si estás utilizando una base de datos relacional, el comando de búsqueda, es e
 myproject
 └───api
     └───products 
-        └───page.js 
+        └───route.js 
 ```
 5. En el archivo page.js, invocaremos la función creada en el punto número 3, por medio de las siguientes instrucciones: 
 ```js
