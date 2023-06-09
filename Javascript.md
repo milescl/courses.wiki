@@ -39,6 +39,23 @@ myproject
 ```
 5. En el archivo page.js, invocaremos la función creada en el punto número 3, por medio de las siguientes instrucciones: 
 ```js
+import { PrismaClient } from '@prisma/client';
+const prisma = new PrismaClient();
+
+export async function getProducts() {
+    const products = await prisma.products.findMany()
+    console.log(products)
+  }
+  
+  getProducts()
+    .then(async () => {
+      await prisma.$disconnect()
+    })
+    .catch(async (e) => {
+      console.error(e)
+      await prisma.$disconnect()
+      process.exit(1)
+    })
 
 ```
 6. Desde el archivo principal app/page.js, pega el contenido que llamará a la API creada.
